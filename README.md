@@ -24,7 +24,7 @@ Unofficial Quest port of Camera2 for Beat Saber
 | Platform | Meta Quest |
 | Game | Beat Saber |
 | Modloader | Scotland2 |
-| Language | C++20 |
+| Language | C++ |
 | Creator | Lars27110 |
 | Status | Compiled & Tested |
 
