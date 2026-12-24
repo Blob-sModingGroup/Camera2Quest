@@ -4,11 +4,11 @@ Unofficial Quest port of Camera2 for Beat Saber
 
 ![Platform](https://img.shields.io/badge/platform-Meta_Quest-black?style=for-the-badge)
 
-![Modloader](https://img.shields.io/badge/modloader-Scotland2-orange?style=for-the-badge)
+![Modloader](https://img.shields.io/badge/modloader-Scotland2-green?style=for-the-badge)
 
-![Language](https://img.shields.io/badge/language-C%2B%2B-blue?style=for-the-badge)
+![Language](https://img.shields.io/badge/language-C%2B%2B-purple?style=for-the-badge)
 
-![Status](https://img.shields.io/badge/status-Compiled%20%26%20Tested-success?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-Tested%20but%20Incomplete-orange?style=for-the-badge)
 
 *Bringing customizable cameras, advanced camera controls and remote streaming to Beat Saber on Meta Quest.*
 
